@@ -8,12 +8,16 @@ Markdown | Less | Pretty
  | **nicely**
 1 | 2 | 3
 
+<script>
+console.log("ciao")
+</script>
+
 <table>
 <tr>
 <td> Status </td> <td> Response </td>
 </tr>
 <tr>
-<td> 200 </td>
+<td>  </td>
 <td>
 
 
